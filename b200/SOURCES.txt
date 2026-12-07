@@ -1,0 +1,6 @@
+/mnt/raid/lbtorch-checkpoint-build/src feature/gradient-checkpointing 85522842583b23789763d9d07da423ed39738315 dirty=0
+/home/nexlayer/lbtorch-train feature/qwen35-training dbf5b22cc880d8c227cd4b16e72439a5b471c3fe dirty=0
+/home/nexlayer/lbtorch-train-app-sm90a tp 136c17f52272efa775b0f2775c1c3f3e18f13df5 dirty=4
+/home/nexlayer/lberl-prod lberl-bypass-mode 06d3a90d26a7ee6259ad354784aab93a7f6f16b0 dirty=0
+/home/nexlayer/lbx-grpo-native real-session 2fe39715b3c067e591db580e2e095ef770d03d00 dirty=2
+/home/nexlayer/lbx-gdn-tp gdn-tp 978860441e909a1bbff4b888fe66b12398dd3bec dirty=0
